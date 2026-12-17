@@ -5,12 +5,6 @@
 			"referenceName": "PostgreSql1",
 			"type": "LinkedServiceReference"
 		},
-		"parameters": {
-			"table_name": {
-				"type": "string",
-				"defaultValue": "customer"
-			}
-		},
 		"annotations": [],
 		"type": "PostgreSqlV2Table",
 		"schema": []
