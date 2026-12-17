@@ -41,25 +41,35 @@
 				"inputs": [
 					{
 						"referenceName": "PostgreSqlTable1",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"table_name": {
+								"value": "@pipeline().parameters.table_name",
+								"type": "Expression"
+							}
+						}
 					}
 				],
 				"outputs": [
 					{
 						"referenceName": "Parquet1",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"adls_directory": {
+								"value": "@pipeline().parameters.adls_directory",
+								"type": "Expression"
+							}
+						}
 					}
 				]
 			}
 		],
-		"variables": {
+		"parameters": {
 			"table_name": {
-				"type": "String",
-				"defaultValue": "customer"
+				"type": "string"
 			},
 			"adls_directory": {
-				"type": "String",
-				"defaultValue": "customer"
+				"type": "string"
 			}
 		},
 		"annotations": []
