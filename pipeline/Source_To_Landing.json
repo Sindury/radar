@@ -66,10 +66,12 @@
 		],
 		"parameters": {
 			"table_name": {
-				"type": "string"
+				"type": "string",
+				"defaultValue": "customer"
 			},
 			"adls_directory": {
-				"type": "string"
+				"type": "string",
+				"defaultValue": "customer"
 			}
 		},
 		"annotations": []
