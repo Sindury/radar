@@ -1,5 +1,5 @@
 {
-	"name": "pipeline1",
+	"name": "Source_To_Landing",
 	"properties": {
 		"activities": [
 			{
